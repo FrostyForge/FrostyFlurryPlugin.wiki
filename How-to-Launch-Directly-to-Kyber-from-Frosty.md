@@ -28,4 +28,14 @@ If you are not already familiar with these programs, please take a few minutes t
 
 ## Intermission: Sanity Check
 
-If you want to make sure you've properly followed the directions up to this point, 
+If you want to make sure you've properly followed the directions up to this point, open Frosty. You should see a new icon (export) in the top left of your screen, next to the "Save as" icon.
+
+## Step 3: Locate Kyber CLI
+
+- Open Frosty Editor and press the Kyber "Launch" button. This will prompt you to "open" an exe file in file explorer. 
+- Navigate to where you stored the Kyber CLI in step 2. Select `kyber_cli.exe` (NOT either of the Maxima executables).
+
+> [!NOTE]
+> You may be prompted to allow `maxima-bootstrap.exe` to run as admin. Accepting this prompt is required to launch Kyber. You will likely be prompted every time you switch between the Kyber launcher and the CLI because each have their own Maxima installation.
+
+Yay, you did it! You should now be able to press that Launch button to start a Kyber server. You can press the Kyber-esque cog to configure the launch options (e.g. mode, map, and load order). See [TODO: LINKME] *Kyber Launch Configuration Guide* for details on those options.
